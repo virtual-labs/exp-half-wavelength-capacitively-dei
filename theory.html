@@ -1,0 +1,615 @@
+<!DOCTYPE html><html lang="en"><head>
+      <!--Google Tag Manager-->
+      <script class="gtm">
+        var dataLayer = [{
+        'labName': 'Virtual Lab',
+        'discipline': 'Test',
+        'college': 'DLBG',
+        'phase': 'Testing',
+        'expName': 'HALF WAVELENGTH CAPACITIVELY COUPLED LINEAR RESONATOR',
+        'expShortName': 'half-wavelength-capacitively'
+        }];
+    
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&amp;l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-5NMQ9NQ');
+      </script>
+      <!--End Google Tag Manager-->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="" name="description">
+    <meta content="" name="author">
+    
+    	<meta name="experiment-short-name" content="half-wavelength-capacitively">
+    	<meta name="developer-institute" content="DLBG">
+    	<meta name="learning-unit" content="HALF WAVELENGTH CAPACITIVELY COUPLED LINEAR RESONATOR">
+    	<meta name="task-name" content="Theory">
+    
+    <!-- For iPhone -->
+    <meta name="msapplication-TileColor" content="#4076e0">
+    <!-- Chrome, Firefox OS and Opera -->
+    <meta name="theme-color" content="#4076e0">
+    <!-- Windows Phone -->
+    <meta name="msapplication-navbutton-color" content="#4076e0">
+    <title>Virtual Labs</title>
+    <link rel="shortcut icon" href="./assets/images/favicon.ico">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/4.0.0/github-markdown.min.css" integrity="sha512-Oy18vBnbSJkXTndr2n6lDMO5NN31UljR8e/ICzVPrGpSud4Gkckb8yUpqhKuUNoE+o9gAb4O/rAxxw1ojyUVzg==" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&amp;family=Raleway&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/fonts/font-awesome-4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="./assets/css/github-markdown.min.css">
+    <link rel="stylesheet" href="./assets/css/vlabs-style.css">
+    <link rel="stylesheet" href="./assets/css/toast.css">
+    <link rel="stylesheet" href="./assets/katex_assets/katex.min.css">
+    
+    <script src="./assets/js/jquery-3.4.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js" integrity="sha384-q2kxQ16AaE6UbzuKqyBE9/u/KzioAlnx2maXQHiDX9d4/zp8Ok3f+M7DPm+Ib6IU" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/js/bootstrap.min.js" integrity="sha384-pQQkAEnwaBkjpqZ8RU1fF1AKtTcHJwFl3pblpTlHXybJjHpMYo79HY3hIi4NKxyj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <style>
+      h1 {
+      font-size: 1.8rem;
+      }
+      h2 {
+      font-size: 1.4rem;
+      }
+      h3 {
+      font-size: 1.2rem;
+      }
+
+      h2, h3 {
+      font-weight: 800;
+      }
+    </style>
+    
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"></head>
+  <body class="p-0 container-fluid vlabs-page d-flex flex-column justify-content-between">
+      <!--Google Tag Manager (noscript)-->
+      <noscript class="gtm">
+        <iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-5NMQ9NQ" style="display:none;visibility:hidden" width="0">
+        </iframe>
+      </noscript>
+      <!--End Google Tag Manager (noscript)-->
+  
+      <header class="vlabs-header sticky-top bg-white">
+        <nav class="p-0 navbar navbar-light d-flex align-items-stretch">
+          
+          <button class="navbar-toggler px-4" type="button" onclick="toggle()">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+      
+          <div class="d-flex justify-content-center">        
+            <a href="https://vlab.co.in" class="navbar-brand">
+              <img src="./assets/images/vlabs-color-small-moe.jpg" alt="vlabs logo" class="vlabs-logo">
+            </a>
+          </div>
+          
+          <div id="headerNavbar" class="d-none border-top flex-grow-1 d-lg-flex align-items-center justify-content-end">
+            <div class="svc-rating-display">
+                <rating-display spreadsheetid="1x12nhpp0QvnsA6x-O1sV4IA9SAbfVsq_wiexWkutOmU" sheetname="Experiment-Database" columnname="Experiment Short Name" columnvalue="half-wavelength-capacitively" imagesdirectory="/plugins/svc-rating/images/">
+                </rating-display>
+            </div>      <div class="svc-rating-submit">
+                <rating-submit title="Rate" this="" experiment="">
+                </rating-submit>
+            </div>      <bug-report id="bug-report" title="[BUG REPORT] HALF WAVELENGTH CAPACITIVELY COUPLED LINEAR RESONATOR" page-type="text" context-info="{&quot;organisation&quot;:&quot;Virtual Labs&quot;,&quot;developer_institute&quot;:&quot;DLBG&quot;,&quot;expname&quot;:&quot;HALF WAVELENGTH CAPACITIVELY COUPLED LINEAR RESONATOR&quot;,&quot;labname&quot;:&quot;Virtual Lab&quot;,&quot;phase&quot;:&quot;Testing&quot;}" checkbox-json="{&quot;text&quot;:[&quot;Insufficient Content&quot;],&quot;video&quot;:[&quot;Insufficient Content&quot;],&quot;assesment&quot;:[&quot;Incorrect Options&quot;,&quot;Incorrect Answer&quot;,&quot;Incorrect Question&quot;],&quot;assessment&quot;:[&quot;Incorrect Options&quot;,&quot;Incorrect Answer&quot;,&quot;Incorrect Question&quot;],&quot;simulation&quot;:[&quot;Simulation Not Working&quot;,&quot;Incorrect Results/Observations&quot;,&quot;Insufficient/Incorrect Instructions&quot;],&quot;DEFAULT&quot;:[&quot;Page Not Loading&quot;,&quot;Content Not Visible&quot;,&quot;Incorrect Content&quot;]}" button_style="border: none; color: #fff; background-color: #288ec8; text-align: center; font-size: 1.05rem; border-radius: 1em;padding: 0.6em 1.2em; margin: 0 10px" position="override" custom_button_class="v-button"></bug-report>
+          </div>
+        </nav>
+      </header>
+      <div class="container-fluid flex-fill d-flex flex-column vlabs-page-main">
+        <div class="row d-flex justify-content-between">
+          <div class="flex-column">
+          <div class="row py-4 px-4 breadcrumbs">
+          	<div class="title is-4 tools">Tools</div>
+          	<span class="mx-2">
+          		<i aria-hidden="true" class="fa fa-angle-right"></i>
+          	</span>
+          	<a href="performance-report.html" class="my-2 mx-3" target="_blank">
+          		<button class="v-button">Performance Tool</button>
+          	</a>
+          	<a href="validator-report.html" class="my-2 mx-3" target="_blank">
+          		<button class="v-button">Validation Tool</button>
+          	</a>
+          </div>
+          </div>
+        </div>
+        <div class="row flex-grow-1 d-flex flex-nowrap flex-column flex-lg-row">
+          <div class="modal fade popupmenu" id="popupMenu" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+              <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                  <div class="modal-content">
+                      <div class="modal-header">
+                          <h5 class="modal-title" id="exampleModalLabel">
+                              <a href="https://vlab.co.in" class="navbar-brand">
+                                  <img src="./assets/images/vlabs-color-small-moe.jpg" alt="vlabs logo" class="vlabs-logo">
+                              </a>
+                          </h5>
+                          <button type="button" class="btn-close align-self-center" data-bs-dismiss="modal" aria-label="Close"></button>
+                      </div>
+                      <div class="modal-body nav-menu">
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="index.html" class="p-2 ">
+                                      Aim
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="theory.html" class="p-2  current-item ">
+                                      Theory
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="pretest.html" class="p-2 ">
+                                      Pretest
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="procedure.html" class="p-2 ">
+                                      Procedure
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="simulation.html" class="p-2 ">
+                                      Simulation
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="posttest.html" class="p-2 ">
+                                      Posttest
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="references.html" class="p-2 ">
+                                      References
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                              <div>
+                                  <div class="d-flex nav-menu-body">
+                                      <a href="feedback.html" class="p-2 ">
+                                      Feedback
+                                      </a>
+                                      
+                                  </div>
+                                  <div id="t-" class="collapse">
+                                      <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                                      </div>
+                                  </div>
+                              </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+          <div class="nav flex-column sidebar nav-menu flex-shrink-0 px-lg-4 align-items-center align-items-lg-start hidden d-none d-lg-flex" id="menu">
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="index.html" class="p-2 ">
+                        Aim
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="theory.html" class="p-2  current-item ">
+                        Theory
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="pretest.html" class="p-2 ">
+                        Pretest
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="procedure.html" class="p-2 ">
+                        Procedure
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="simulation.html" class="p-2 ">
+                        Simulation
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="posttest.html" class="p-2 ">
+                        Posttest
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="references.html" class="p-2 ">
+                        References
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex nav-menu-body">
+                        <a href="feedback.html" class="p-2 ">
+                        Feedback
+                        </a>
+                        
+                    </div>
+                    <div id="t-" class="collapse">
+                        <div class="px-3 d-flex flex-column tasks align-items-center align-items-lg-start">
+                        </div>
+                    </div>
+                </div>
+          </div>          <div class="vlabs-page-content px-5 pb-4 flex-grow-1 markdown-body">
+            <div class="text-center fix-spacing">
+              <h2 id="half-wavelength-capacitively-coupled-linear-resonator">Half Wavelength Capacitively Coupled Linear Resonator</h2>
+          
+            </div>
+              <h2 id="theory">Theory</h2>
+          <h3 id="1-introduction">1. Introduction</h3>
+          <p>A microwave resonator is a structure that stores electromagnetic energy at particular frequencies. Microstrip resonators are commonly used in microwave filters and other frequency-selective circuits. A microstrip line consists of a conducting strip on one surface of a dielectric substrate, with a ground plane on the opposite surface.</p>
+          <p>The half-wavelength capacitively coupled microstrip linear resonator considered in this experiment consists of a central resonator strip separated from two identical feed lines by narrow coupling gaps. The feed lines are connected to Port 1 and Port 2, both referenced to 50 Ω. Energy is coupled into and out of the resonator through the electric fields across the gaps, rather than through direct metallic connections.</p>
+          <p>The main design parameters are:</p>
+          <table>
+          <thead>
+          <tr>
+          <th>Symbol</th>
+          <th>Description</th>
+          </tr>
+          </thead>
+          <tbody><tr>
+          <td>$L$</td>
+          <td>Physical length of the resonator strip</td>
+          </tr>
+          <tr>
+          <td>$W$</td>
+          <td>Width of the resonator strip</td>
+          </tr>
+          <tr>
+          <td>$g$</td>
+          <td>Width of each coupling gap</td>
+          </tr>
+          <tr>
+          <td>$L_f$</td>
+          <td>Length of each feed line</td>
+          </tr>
+          <tr>
+          <td>$W_f$</td>
+          <td>Width of each feed line</td>
+          </tr>
+          <tr>
+          <td>$h$</td>
+          <td>Substrate thickness</td>
+          </tr>
+          <tr>
+          <td>$\varepsilon_r$</td>
+          <td>Relative permittivity of the substrate</td>
+          </tr>
+          <tr>
+          <td>$\tan\delta$</td>
+          <td>Dielectric loss tangent</td>
+          </tr>
+          </tbody></table>
+          <h3 id="2-microstrip-propagation-and-the-half-wavelength-condition">2. Microstrip propagation and the half-wavelength condition</h3>
+          <p>The electromagnetic field in a microstrip line occupies both the dielectric and the air above it. The fundamental propagation mode is approximately quasi-transverse electromagnetic (quasi-TEM). Its phase velocity is described using the effective relative permittivity $\varepsilon_{\mathrm{eff}}$, which depends on geometry, substrate permittivity and frequency.</p>
+          <p>The free-space wavelength and guided wavelength are</p>
+          <p>$$
+          \lambda_0=\frac{c_0}{f},
+          \qquad
+          \lambda_g(f)=\frac{c_0}{f\sqrt{\varepsilon_{\mathrm{eff}}(f)}},
+          $$</p>
+          <p>where $c_0$ is the speed of light in vacuum and $f$ is the frequency in hertz.</p>
+          <p>The phase constant is</p>
+          <p>$$
+          \beta(f)=\frac{2\pi f}{c_0}\sqrt{\varepsilon_{\mathrm{eff}}(f)}.
+          $$</p>
+          <p>An ideal open-ended resonator supports the fundamental half-wavelength mode when its electrical length is approximately $\pi$ radians:</p>
+          <p>$$
+          \beta(f_{\mathrm{bare}})L=\pi.
+          $$</p>
+          <p>If dispersion is neglected for an approximate estimate,</p>
+          <p>$$
+          f_{\mathrm{bare}}\approx
+          \frac{c_0}{2L\sqrt{\varepsilon_{\mathrm{eff}}}}.
+          $$</p>
+          <p>Here $L$ is expressed in metres. This expression shows that increasing the resonator length or effective permittivity reduces the approximate resonant frequency.</p>
+          <p>In the actual capacitively coupled structure, the fringing fields and the gap capacitances store additional electric energy and alter the boundary conditions. Therefore, the coupled fundamental transmission peak $f_r$ is not necessarily equal to the bare half-wavelength frequency. The simulation finds $f_r$ from the response of the complete two-port network.</p>
+          <h3 id="3-capacitive-coupling-and-equivalent-circuit">3. Capacitive coupling and equivalent circuit</h3>
+          <p>The narrow gap between two microstrip conductors provides capacitance because the electric field extends from one conductor to the other. At microwave frequencies this capacitance allows alternating current coupling in the two-port circuit, although the strips are not directly connected.</p>
+          <p>In the simulation, each gap is represented using a capacitive π-network consisting of:</p>
+          <ul>
+          <li>a series coupling capacitance $C_s$ between the two conductors;</li>
+          <li>a feed-side shunt capacitance $C_{pf}$ to ground;</li>
+          <li>a resonator-side shunt capacitance $C_{pr}$ to ground.</li>
+          </ul>
+          <p>The distributed equivalent circuit is arranged as follows:</p>
+          <pre><code class="language-text">50 Ω Port 1 — Feed TL — Gap π — Resonator TL — Reversed Gap π — Feed TL — 50 Ω Port 2
+          </code></pre>
+          <p>Both gap networks are referenced to the same ground plane. The input and output gaps have reversed orientations. The central element is a distributed transmission line, not a single lumped capacitor or inductor. The gap capacitances include end loading; the model does not add a separate open-end length correction to the resonator, which would count that effect twice.</p>
+          <p>Reducing the gap generally increases capacitive coupling, whereas increasing the gap weakens coupling. The gap also affects the coupled resonant frequency. Coupling strength influences the loaded bandwidth, transmission magnitude and external quality factor.</p>
+          <h3 id="4-two-port-scattering-parameters">4. Two-port scattering parameters</h3>
+          <p>At microwave frequencies, voltage and current are often described in terms of travelling waves. Scattering parameters relate the outgoing waves $b_1,b_2$ to the incoming waves $a_1,a_2$ at the ports:</p>
+          <p>$$
+          \begin{bmatrix}b_1\b_2\end{bmatrix}
+          =
+          \begin{bmatrix}
+          S_{11}&amp;S_{12}\
+          S_{21}&amp;S_{22}
+          \end{bmatrix}
+          \begin{bmatrix}a_1\a_2\end{bmatrix}.
+          $$</p>
+          <p>With Port 2 terminated in its reference impedance ($a_2=0$),</p>
+          <p>$$
+          S_{11}=\frac{b_1}{a_1},
+          \qquad
+          S_{21}=\frac{b_2}{a_1}.
+          $$</p>
+          <ul>
+          <li>$S_{11}$ is the input reflection coefficient.</li>
+          <li>$S_{21}$ is the forward transmission coefficient.</li>
+          </ul>
+          <p>The magnitudes in decibels are</p>
+          <p>$$
+          S_{11,\mathrm{dB}}=20\log_{10}|S_{11}|,
+          \qquad
+          S_{21,\mathrm{dB}}=20\log_{10}|S_{21}|.
+          $$</p>
+          <p>For the matched, real port reference impedances used here, the fractions of incident power reflected and transmitted are $|S_{11}|^2$ and $|S_{21}|^2$, respectively. The insertion loss is</p>
+          <p>$$
+          \mathrm{IL}=-20\log_{10}|S_{21}|\ \mathrm{dB}.
+          $$</p>
+          <p>At a transmission resonance, $|S_{21}|$ reaches a local maximum. Reflection often decreases near this resonance, although perfect impedance matching is not guaranteed. Because the resonator is a distributed structure, a sufficiently wide frequency sweep can contain higher-order resonances in addition to the fundamental.</p>
+          <p>The 50 Ω reference is an RF interconnection and measurement convention. It does not mean that the resonator strip or its feed lines necessarily have precisely 50 Ω characteristic impedance; their impedances depend on their geometry and substrate.</p>
+          <h3 id="5-smith-chart-phase-and-group-delay">5. Smith chart, phase and group delay</h3>
+          <p>The Smith chart represents the complex input reflection coefficient</p>
+          <p>$$
+          \Gamma=S_{11}=\frac{Z_{\mathrm{in}}-Z_{\mathrm{ref}}}
+          {Z_{\mathrm{in}}+Z_{\mathrm{ref}}},
+          \qquad Z_{\mathrm{ref}}=50\ \Omega,
+          $$</p>
+          <p>where $Z_{\mathrm{in}}$ is the input impedance with the output port terminated in its reference impedance. The chart centre corresponds to $\Gamma=0$, or matching to 50 Ω. The locus changes with frequency; the magnitude and phase of the reflection coefficient are both represented. Several loops can occur over a broad sweep of a distributed resonator.</p>
+          <p>The phase of a complex quantity is commonly displayed within $-180^\circ$ to $+180^\circ$. A wrapped phase graph has a discontinuity at the branch boundary, even though the underlying complex response may vary continuously. An unwrapped phase view removes the artificial 360° jumps where the phase is well defined. At zero reflection magnitude the reflection phase is undefined.</p>
+          <p>Group delay describes the frequency derivative of the transmission phase:</p>
+          <p>$$
+          \tau_g=-\frac{d\arg(S_{21})}{d\omega}
+          =-\frac{1}{2\pi}\frac{d\arg(S_{21})}{df},
+          $$</p>
+          <p>where $\omega=2\pi f$, the phase is expressed in radians and $f$ is in hertz. Group-delay peaks near narrow transmission resonances indicate rapid transmission-phase variation. The simulator calculates group delay in nanoseconds.</p>
+          <h3 id="6-bandwidth-and-quality-factor">6. Bandwidth and quality factor</h3>
+          <p>For an isolated transmission resonance, let $f_l$ and $f_h$ be the frequencies below and above the fundamental peak at which the transmitted power is half its peak value. This corresponds to a decrease of approximately 3.01 dB relative to the peak in the $S_{21}$ magnitude plot:</p>
+          <p>$$
+          |S_{21}(f_l)|^2=|S_{21}(f_h)|^2
+          =\frac{|S_{21}(f_r)|^2}{2}.
+          $$</p>
+          <p>The 3 dB bandwidth and loaded quality factor are</p>
+          <p>$$
+          \mathrm{BW}=f_h-f_l,
+          \qquad
+          Q_L=\frac{f_r}{\mathrm{BW}}.
+          $$</p>
+          <p>Loaded Q includes the effects of internal losses and the coupling to the external ports. A larger $Q_L$ corresponds to a narrower fractional bandwidth for an isolated resonance.</p>
+          <p>For an isolated, symmetric resonator with two equal external coupling paths, the usual approximate relation is</p>
+          <p>$$
+          \frac{1}{Q_L}\approx\frac{1}{Q_u}+\frac{2}{Q_{e,\mathrm{port}}},
+          $$</p>
+          <p>where $Q_u$ is the unloaded quality factor and $Q_{e,\mathrm{port}}$ is the external quality factor associated with either one of the two identical coupling ports. The simulation estimates the unloaded line Q from the analytical propagation loss and infers the per-port external Q when the isolated-mode approximation is applicable. These estimates are not independent measurements.</p>
+          <h3 id="7-standing-waves-and-field-distribution">7. Standing waves and field distribution</h3>
+          <p>For an ideal weakly coupled open-ended half-wavelength resonator, the approximate fundamental voltage and current magnitudes are</p>
+          <p>$$
+          |V(z)|\propto
+          \left|\cos\left(\frac{\pi z}{L}\right)\right|,
+          \qquad
+          |I(z)|\propto
+          \left|\sin\left(\frac{\pi z}{L}\right)\right|,
+          \qquad 0\le z\le L.
+          $$</p>
+          <p>At the fundamental resonance:</p>
+          <ul>
+          <li>voltage is largest near both ends, with end voltages of opposite phase, and is small near the centre;</li>
+          <li>current is small near the ends and largest near the centre.</li>
+          </ul>
+          <p>In the actual coupled, lossy circuit the minima and maxima need not have their exact ideal positions or values. The simulation solves the longitudinal voltage and current profiles and uses their normalized magnitudes as quasi-TEM electric- and magnetic-field proxies. These profiles explain the fundamental standing-wave pattern but are not spatially resolved, full-wave electric or magnetic field maps.</p>
+          <h3 id="8-effect-of-physical-and-substrate-parameters">8. Effect of physical and substrate parameters</h3>
+          <p>For the default design of this experiment, the following trends are obtained when one parameter is changed while the others remain fixed.</p>
+          <table>
+          <thead>
+          <tr>
+          <th>Parameter change</th>
+          <th>Expected effect</th>
+          </tr>
+          </thead>
+          <tbody><tr>
+          <td>Increase $L$</td>
+          <td>Decrease in the fundamental resonant frequency</td>
+          </tr>
+          <tr>
+          <td>Increase $g$</td>
+          <td>Weaker coupling, narrower bandwidth and lower peak transmission in the tested design</td>
+          </tr>
+          <tr>
+          <td>Decrease $\varepsilon_r$</td>
+          <td>Increase in the fundamental resonant frequency</td>
+          </tr>
+          <tr>
+          <td>Increase $\tan\delta$</td>
+          <td>Greater dielectric loss, lower peak transmission and loaded Q, and wider bandwidth in the tested design</td>
+          </tr>
+          </tbody></table>
+          <p>The exact response is calculated from the complete circuit because its coupling, phase velocity and losses depend on the input design and frequency.</p>
+          <h3 id="9-analytical-model-and-validity">9. Analytical model and validity</h3>
+          <p>The numerical model cascades the dispersive, lossy feed lines, two gap π-networks and central transmission line using ABCD matrices. For a uniform transmission line of length $\ell$, propagation constant $\gamma=\alpha+j\beta$ and characteristic impedance $Z_0$, the matrix is</p>
+          <p>$$
+          \mathbf M_{\mathrm{TL}}=
+          \begin{bmatrix}
+          \cosh(\gamma\ell)&amp;Z_0\sinh(\gamma\ell)\
+          \sinh(\gamma\ell)/Z_0&amp;\cosh(\gamma\ell)
+          \end{bmatrix}.
+          $$</p>
+          <p>For the cascaded two-port matrix $\begin{bmatrix}A&amp;B\C&amp;D\end{bmatrix}$, with equal real reference impedances $Z_{\mathrm{ref}}$,</p>
+          <p>$$
+          S_{21}=\frac{2}{A+B/Z_{\mathrm{ref}}+CZ_{\mathrm{ref}}+D},
+          $$</p>
+          <p>$$
+          S_{11}=\frac{A+B/Z_{\mathrm{ref}}-CZ_{\mathrm{ref}}-D}
+          {A+B/Z_{\mathrm{ref}}+CZ_{\mathrm{ref}}+D}.
+          $$</p>
+          <p>The model uses Hammerstad–Jensen quasi-static microstrip parameters, Kirschning–Jansen dispersion, analytical conductor and dielectric loss, and a microstrip-gap capacitance model. Copper thickness is fixed at 35 µm, resistivity at $1.724\times10^{-8}\ \Omega\cdot\mathrm{m}$, and conductor roughness at zero.</p>
+          <p>The gap model is used within its documented geometry and substrate ranges: $6\le\varepsilon_r\le13$, $0.1\le W/h,W_f/h\le3$, the wider-to-narrower strip-width ratio is at most 3, and $g/h\ge0.2$. Additional thickness, passive-capacitance and frequency guards apply; the simulator rejects combinations outside these limits. The sweep must remain within the permitted frequency range for the selected design. See <strong>Concept → Formulas</strong> for the complete constraints.</p>
+          <p>This model is suitable for studying the fundamental and resolved longitudinal resonances of the supported design geometries. It is not a full-wave electromagnetic solver: radiation, higher transverse modes, conductor roughness and manufacturing tolerances are not modeled. Its response has been numerically compared with Qucs-S for the default design and selected parameter variations; that comparison is circuit-model verification and not measured-device or full-wave validation.</p>
+          
+          </div>
+          <div class="bug-report-mobile">
+              <bug-report id="bug-report" title="[BUG REPORT] HALF WAVELENGTH CAPACITIVELY COUPLED LINEAR RESONATOR" page-type="text" context-info="{&quot;organisation&quot;:&quot;Virtual Labs&quot;,&quot;developer_institute&quot;:&quot;DLBG&quot;,&quot;expname&quot;:&quot;HALF WAVELENGTH CAPACITIVELY COUPLED LINEAR RESONATOR&quot;,&quot;labname&quot;:&quot;Virtual Lab&quot;,&quot;phase&quot;:&quot;Testing&quot;}" checkbox-json="{&quot;text&quot;:[&quot;Insufficient Content&quot;],&quot;video&quot;:[&quot;Insufficient Content&quot;],&quot;assesment&quot;:[&quot;Incorrect Options&quot;,&quot;Incorrect Answer&quot;,&quot;Incorrect Question&quot;],&quot;assessment&quot;:[&quot;Incorrect Options&quot;,&quot;Incorrect Answer&quot;,&quot;Incorrect Question&quot;],&quot;simulation&quot;:[&quot;Simulation Not Working&quot;,&quot;Incorrect Results/Observations&quot;,&quot;Insufficient/Incorrect Instructions&quot;],&quot;DEFAULT&quot;:[&quot;Page Not Loading&quot;,&quot;Content Not Visible&quot;,&quot;Incorrect Content&quot;]}" position="override" button_style="
+                          position: fixed; 
+                          bottom: 20px;
+                          right: 20px;
+                          z-index: 1;
+                          font-size: 0;
+                          padding: 25px;
+                          border-radius: 50%;
+                          border: none;
+                          background-color: #0fc0ff;
+                          background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAAAtCAYAAAA6GuKaAAAAAXNSR0IArs4c6QAABiFJREFUaEPFmVuMFEUUhv/TM7uwoBGVyG22u7ZnYGG5REETo8RA1BhFIka8ABFf0PCgDxhFEpCLqAlE1OiTiSj4gFGjD0QBETQaEqPRICALSHdPV+8YQQJBA+wuO1PHdMNcWGame2ZWqMfuc/nq1KlT1acJAzhShjFVAUsYdL8G3HjRdA7gHwna5uahLR91dnaeb9QlNWrA1+/o6GjuPnv2DQ30LICKNhk4qLF63PK8g434rejATJhjKa6m9WazOzOZzKlKTmYAcc8QnxEwJwqIAk5STpvpZJwD1eTHjR43PKflhtkZ2+ovVxbaTJiTSVM/gzCYGIebu4fc1nmi80w5J0nDWA7Qq1GACzLMR3pV7pZMJtNdTs/UzelE6msAQ0BYb7vuS6VyZaGTungGhPfygkRYZ7nusv4OEonEDc2xuEfA0JqgATBhieO6b/fXE0IM1pgPECgVvGP+x/bksFDo1JhUguPZI8FMAz0+zzFtSjqd9p8VRlJvew7E79QKHNgEDjrSndRfNyXEGmasLK4KttmeOysU2hdIGm0vA/xKUZh32VLeW6psCrGMmO+uB5qIeEh398P7jx8/m9cP9pGm9vtpmQ9WjHDzUSkPRYJOpVKDuK9vP0Dj8goMfsSR8ot6IKPoJI22XUBpEHitLWUx6heNVC15pmHMItCXBYeKPUZsLlFWVYNQsVg2nU7v82XaW1tHZ4lGhUEztOlEKOQ4A/b5XHZyuc0aWqdNIbYSY3aY00veM/9te3KE/ywlxGpmrKpJP8h5ftCR8qtyeqHQY3XdVNAO5vMskvMGoRWrT9Ke90QlX6HQF6N16Y4OI28Ampn/jatcxx+ZzJ8NQScSiZZBWvzJwAhhJoCKUQhkaoVmnAZoJcC9WowOH02nf6gWl0iRLpQk3ZwOym0n0DVVg10rNAAF7Ig1xedYltUbtpCRoZO6Po1J+z7S6VcHdLCIClusLnfBgED7NVv1ZX8lYGKYwbrSo8Qogxc4Um5pOD1Mo20DgZ+PBFxPTpcYJuBUljDRdd1jdW/EcYnEmKwWSxNR05WADnwo2mB3pV+oGzopxDowlkYGbjDSF9ILpwd1D2mtdB2uuhEv3D+yfwG4/opCB5WVnrZk+v1yfqtCJ3X9TpC2pybggYj0BYcf29KdXwe0WArCuqsCzSxtT4qq0GareStIXXo3JjxGwNSrAh0crMFFq3jYEJ9wpPygkB6mYZwg0PCaAcsp1Hm4RPFtS5eK0LpxvqayVs3DlYIO7r0K8xUhlufRGKNrupLmFQcImsEZBhWaOxq4y5ZyRvXqIcSnYDwaZdkukRkgaGqK32RZ1on+/qt/buliFRFWXxXokonXBJ3S22Yz8darAc2sdjqed1/NddpvnMQUHwPRdTWBD0R6EBbbrltoGJX6D71PJ3V9E0h76kpCMzirNTWNLpfPPkcodNDXi6m9QLGqhE6gwUgzaKMj04sq+QmF9hVrjnYj0IwejmvtjuN4DUEbhjEqztgLoqCXEToagQavsKV8rZqPSJH2DaSEmMGMXZHSpE5oZnzneK7fL8w1DJ1sTU6CltvEwPj/88OWwRYx77Y9b3HD0KYuvqUL/Y5oo85I542TooesrnTF8yE0PUwh5hGj6tfxZTNpEBqKvUE9QyfW9bnV3t5+bV9P7yECxuTBFGOvRn5v5eJgTLzsUhUFmuGCcLJoBiNL/ZT7bVFYiWrrnTSM9QC9WBSmzy2ZnluqI4QYGQcWM/O8Qi+7EjSjB4xtTNqHjuf4HVHO20q1tiZZi/k/j1r8Z8zcRxyfanfZv/dnrJgeYw1jQo6xr+SOfY5j2oRq9VMIIWLA7QSMslz3raDGG8ZMJhoPpR1QmvrFdd2eSoFKGm0rAF5bfM97bCnvKp2c/64idFLXd4C0woWFwMstKV+PthPrk/L/R/aeOfcbCBOKq8uLLCk3llos/0tON+8hUt+U5O1Rao5PjtIcrA+3qOWvDEC78wFlIO1I1wyFTuptC0G8uWSZHrCl3N4oUFT9NiE2a4yFQW6DLUfKsaHQU0aMGHq2pWULM98Bpncdzy35yxXVdf1yftXK9vS8CUVjtBjWHHXdn0qt/Qf/x1JblU8EiAAAAABJRU5ErkJggg==);
+                          background-repeat: no-repeat;
+                          background-position: center;
+                          background-size: 30px;
+                          filter: invert(1);">
+              </bug-report>
+          </div>        </div>
+      </div>
+      <footer class="text-light pt-2 vlabs-footer d-flex flex-column">
+        <div class="row px-5 mx-0">
+          <div class="col d-flex flex-column">
+            <span class="font-weight-bold vlabs-footer-sect-name pb-2 mb-3">Community Links</span>
+            <a href="https://www.sakshat.ac.in/" class="text-light">Sakshat Portal</a>
+            <a href="http://outreach.vlabs.ac.in/" class="text-light">Outreach Portal</a>
+            <a href="https://vlab.co.in/faq" class="text-light">FAQ: Virtual Labs</a>
+          </div>
+          <div class="col d-flex flex-column">
+            <span class="font-weight-bold vlabs-footer-sect-name pb-2 mb-3">Contact Us</span>
+            <span> Phone: General Information: 011-26582050 </span>
+            <span> Email: support@vlabs.ac.in </span>
+          </div>
+          <div class="col d-flex flex-column">
+            <span class="font-weight-bold vlabs-footer-sect-name pb-2 mb-3">Follow Us</span>
+            <div class="social-links">
+      	<a class="p-2 mt-1 mr-2 d-inline-flex justify-content-center align-items-center" style="background: #55acee;" href="https://twitter.com/TheVirtualLabs">
+      	  <i class="fab fa-twitter"></i>
+      	</a>
+      	<a class="p-2 mt-1 mr-2 d-inline-flex justify-content-center align-items-center" style="background: #3b5998;" href="https://www.facebook.com/Virtual-Labs-IIT-Delhi-301510159983871/">
+      	  <i class="fab fa-facebook"></i>
+      	</a>
+      	<a class="p-2 mt-1 mr-2 d-inline-flex justify-content-center align-items-center" style="background: #e52d27;" href="https://www.youtube.com/watch?v=asxRaOgk6a0">
+      	  <i class="fab fa-youtube"></i>
+      	</a>
+      	<a class="p-2 mt-1 mr-2 d-inline-flex justify-content-center align-items-center" style="background: #2867B2;" href="https://in.linkedin.com/in/virtual-labs-008ba9136">
+      	  <i class="fab fa-linkedin"></i>
+      	</a>
+            </div>
+          </div>
+        </div>
+        <div class="m-0 py-2 text-center" style="font-family: &quot;Open Sans&quot;, sans-serif; background: #212121;">
+          <a class="text-primary font-weight-bold" href="https://www.gnu.org/licenses/agpl-3.0.en.html"> AGPL 3.0 </a>
+          &nbsp;&amp;&nbsp;
+          <a class="text-primary font-weight-bold" href="https://creativecommons.org/licenses/by-nc-sa/4.0/"> Creative Commons (CC BY-NC-SA 4.0) </a>
+        </div>
+      </footer>
+    <script src="./assets/js/toggleSidebar.js"></script>
+    <script src="./assets/js/event-handler.js"></script>
+
+
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+            navigator.serviceWorker.register("sw.js");
+        });
+      }
+    </script>
+  
+
+<script type="module" src="https://cdn.vlabs.ac.in/bug-report/vlabs-bug-report.js"></script><script type="module" src="/exp-half-wavelength-capacitively-dei/plugins/svc-rating/index.js"></script><script type="module" src="/exp-half-wavelength-capacitively-dei/plugins/svc-rating/config.js"></script><script type="module" src="https://apis.google.com/js/api.js"></script></body></html>
